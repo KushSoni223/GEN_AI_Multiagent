@@ -1,0 +1,30 @@
+# Multi-Agent Research System
+# Python: 3.11+ recommended
+
+# Core LangChain / LCEL
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langgraph>=1.0,<2.0
+
+# Mistral LLM integration
+langchain-mistralai>=0.2.0,<1.0
+
+# Tavily web-search integration
+langchain-tavily>=0.2.18,<1.0
+
+# BeautifulSoup web scraping
+beautifulsoup4>=4.12,<5.0
+requests>=2.32,<3.0
+lxml>=5.0,<7.0
+
+# Environment variables / configuration
+python-dotenv>=1.0,<2.0
+
+# Tavily API
+tavily
+
+streamlit
+
+# Optional: LangChain observability/tracing
+# Uncomment if you want LangSmith tracing:
+# langsmith>=0.3.0
